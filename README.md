@@ -26,10 +26,10 @@
 | 小米6 | HyperOS 2 |
 | Redmi Note 11R | HyperOS 3–4 |
 
-## 🛠 技术栈
+## 🛠 hyw
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=android&perline=12" alt="技术栈" />
+  <img src="[https://skillicons.dev/icons?i=android&perline=12](https://avatars.githubusercontent.com/u/358096661?v=4)" alt="技术栈" />
 </p>
 
 **ROM**：HyperOS 2–4 · Android
