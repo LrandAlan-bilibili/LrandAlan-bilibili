@@ -1,41 +1,40 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=我是Alan，你好喵;欢迎来到我的主页！;看看有啥玩的ha！" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=%E6%88%91%E6%98%AFAlan%EF%BC%8C%E4%BD%A0%E5%A5%BD%E5%96%B5;%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84%E4%B8%BB%E9%A1%B5%EF%BC%81;%E7%9C%8B%E7%9C%8B%E6%9C%89%E5%95%A5%E7%8E%A9%E7%9A%84ha%EF%BC%81" alt="Typing SVG" />
 
-**AlanHyperBoot** · 为小米6 与 Redmi Note 11R 适配小米澎湃 OS 2–4。
+**AlanHyperBoot** · 为小米6 适配小米澎湃 OS 2，为 Redmi Note 11R 适配小米澎湃 OS 3–4。
 
 </div>
 
-## 🔭 Focus
+## 🔭 关于我
 
-- **个人介绍**：我是Alan，很高兴认识你们
-- **HyperOS ROM 适配**：为小米6 与 Redmi Note 11R 打包小米澎湃 OS 2–4 的 ROM 包
+- **个人介绍**：我是 Alan，酷安话题「AlanHyperBoot」的 ROM 作者，很高兴认识大家
+- **HyperOS ROM 适配**：为小米6 适配小米澎湃 OS 2，为 Redmi Note 11R 适配小米澎湃 OS 3–4
 - **跨版本覆盖**：同一话题下覆盖 HyperOS 2、3、4
-- **酷安话题**：以「AlanHyperBoot」话题发布
-- **bilibili**：https://space.bilibili.com/677046989
+- **Bilibili**：[我的 B 站主页](https://space.bilibili.com/677046989)
 
 ## 🧩 项目
 
 | 项目 | 说明 | 技术 |
 | --- | --- | --- |
-| **AlanHyperBoot** | 面向小米6 与 Redmi Note 11R 的 HyperOS 2–4 ROM 适配包 | HyperOS · Android |
+| **AlanHyperBoot** | 为小米6（HyperOS 2）与 Redmi Note 11R（HyperOS 3–4）提供的 ROM 适配包 | HyperOS · Android |
 
 ## 📱 适配设备
 
-| 机型 | 系统 |
+| 机型 | 适配系统 |
 | --- | --- |
-| 小米6 | HyperOS 2 适配包 |
-| Redmi Note 11R | HyperOS 3–4 适配包 |
+| 小米6 | HyperOS 2 |
+| Redmi Note 11R | HyperOS 3–4 |
 
-## 🛠 Tech Stack
+## 🛠 技术栈
 
 <p align="center">
-  <img src="[https://skillicons.dev/icons?i=android&perline=12](https://avatars.githubusercontent.com/u/358096661?v=4)" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=android&perline=12" alt="技术栈" />
 </p>
 
 **ROM**：HyperOS 2–4 · Android
 
-## 🐍 Contributions
+## 🐍 贡献
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LrandAlan-bilibili/LrandAlan-bilibili/output/github-snake-dark.svg" />
