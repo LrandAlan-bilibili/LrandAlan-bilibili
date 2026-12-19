@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=AlanHyperBoot;HyperOS+2-4+ROM+for+Xiaomi+6+%26+Redmi+Note+11R;Custom+ROM+Adaptation" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=我是Alan，你好喵;欢迎来到我的主页！;看看有啥玩的ha！" alt="Typing SVG" />
 
-**AlanHyperBoot** · 酷安话题 ROM，为小米6 与 Redmi Note 11R 适配小米澎湃 OS 2–4。
+**AlanHyperBoot** · 为小米6 与 Redmi Note 11R 适配小米澎湃 OS 2–4。
 
 </div>
 
@@ -14,13 +14,13 @@
 - **酷安话题**：以「AlanHyperBoot」话题发布
 - **bilibili**：https://space.bilibili.com/677046989
 
-## 🧩 Featured Projects
+## 🧩 项目
 
 | 项目 | 说明 | 技术 |
 | --- | --- | --- |
 | **AlanHyperBoot** | 面向小米6 与 Redmi Note 11R 的 HyperOS 2–4 ROM 适配包 | HyperOS · Android |
 
-## 📱 Supported Devices
+## 📱 适配设备
 
 | 机型 | 系统 |
 | --- | --- |
@@ -30,7 +30,7 @@
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=android&perline=12" alt="Tech stack" />
+  <img src="[https://skillicons.dev/icons?i=android&perline=12](https://avatars.githubusercontent.com/u/358096661?v=4)" alt="Tech stack" />
 </p>
 
 **ROM**：HyperOS 2–4 · Android
