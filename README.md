@@ -19,13 +19,15 @@
 | --- | --- | --- |
 | **AlanHyperBoot** | 为小米6（HyperOS 2）与 Redmi Note 11R（HyperOS 3–4）提供的 ROM 适配包 | HyperOS · Android |
 | **Skyward-light** | 为 Redmi Note 11R 适配开源恢复环境 Skyward Recovery | Android Recovery |
+| **light-4.19-6.12bpf** | 为 Redmi Note 11R 适配一个更新的6.12bpf以及erofs文件系统内核 | Android Linux Kernel |
+
 
 ## 📱 适配设备
 
-| 机型 | 适配系统 |
+| 机型 | 适配项目和系统 |
 | --- | --- |
 | 小米6 | HyperOS 2 |
-| Redmi Note 11R | HyperOS 3–4 |
+| Redmi Note 11R | HyperOS 3–4  Kernel 4.19 |
 
 ## 🛠 hyw
 
